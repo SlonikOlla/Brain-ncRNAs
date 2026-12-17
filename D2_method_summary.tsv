@@ -1,0 +1,4 @@
+mode	genes_in_annotation	genes_retained	FDR_005	FDR_005_absLFC1	candidates_tested	candidates_direction_agree	candidates_FDR_005
+standard	78733	23328	2497	994	14	14	10
+nonoverlapping	74471	24040	2567	1013	14	14	11
+nonoverlapping90	74471	19028	2463	946	13	13	10

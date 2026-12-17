@@ -1,0 +1,2 @@
+run_accession	fastq_ftp	fastq_md5	fastq_bytes
+SRR31935350	ftp.sra.ebi.ac.uk/vol1/fastq/SRR319/050/SRR31935350/SRR31935350_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR319/050/SRR31935350/SRR31935350_2.fastq.gz	e388e5f5211bea5a94a3107a5bc7148d;4461cb3efebbeddaa61babb3cde80212	1578141058;1614824051

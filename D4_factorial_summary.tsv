@@ -1,0 +1,16 @@
+mode	contrast	retained	tested	FDR_005	FDR_005_absLFC1
+standard	Forebrain	28023	28023	4434	1962
+standard	Midbrain	28023	28023	3564	1533
+standard	Hindbrain	28023	28023	4366	1808
+standard	Interaction_Midbrain	28023	28023	2660	1405
+standard	Interaction_Hindbrain	28023	28023	2522	1030
+nonoverlapping	Forebrain	28835	28835	4569	1999
+nonoverlapping	Midbrain	28835	28835	3674	1569
+nonoverlapping	Hindbrain	28835	28835	4481	1860
+nonoverlapping	Interaction_Midbrain	28835	28835	2779	1446
+nonoverlapping	Interaction_Hindbrain	28835	28835	2597	1047
+nonoverlapping90	Forebrain	22082	22082	4263	1853
+nonoverlapping90	Midbrain	22082	22082	3493	1472
+nonoverlapping90	Hindbrain	22082	22082	4288	1737
+nonoverlapping90	Interaction_Midbrain	22082	22082	2600	1386
+nonoverlapping90	Interaction_Hindbrain	22082	22082	2463	1021

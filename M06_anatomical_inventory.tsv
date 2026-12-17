@@ -1,0 +1,28 @@
+Region	Subregion	Subdivision	NCells
+Brain	Brain	Brain	85902
+Cerebellum	Cerebellum	Cerebellum	142343
+Diencephalon	Diencephalon	Diencephalon	34578
+Diencephalon	Hypothalamus	Hypothalamus	46480
+Diencephalon	Thalamus	Thalamus	109027
+Forebrain	Forebrain	Forebrain	211575
+Forebrain	Subcortex	Subcortex	101785
+Head	Head	Head	6724
+Hindbrain	Hindbrain	Hindbrain	63091
+Medulla	Medulla	Medulla	127678
+Midbrain	Midbrain	Midbrain	196092
+Midbrain	Midbrain dorsal	Midbrain dorsal	42928
+Midbrain	Midbrain ventral	Midbrain ventral	16778
+Pons	Pons	Pons	95882
+Telencephalon	Cortex	Cortex	144717
+Telencephalon	Cortex	Cortex entorhinal	10839
+Telencephalon	Cortex	Cortex frontal	22264
+Telencephalon	Cortex	Cortex hemisphere A	7242
+Telencephalon	Cortex	Cortex hemisphere B	13199
+Telencephalon	Cortex	Cortex occipital	13348
+Telencephalon	Cortex	Cortex parietal	13486
+Telencephalon	Cortex	Cortex temporal	18301
+Telencephalon	Cortex	Cortical hem	6831
+Telencephalon	Hippocampus	Hippocampus	15605
+Telencephalon	Striatum	Caudate+Putamen	13174
+Telencephalon	Striatum	Striatum	94877
+Telencephalon	Telencephalon	Telencephalon	7052
